@@ -70,3 +70,9 @@ The links from this page to those pages use the same words as the queries (see `
 
 - `crl_cap` and the Crypto Research Labs screenshot are dated; refresh both when the dashboard changes a lot.
 - `YEAR` in `build.py` for the copyright line.
+
+---
+
+## По-русски
+
+Личный сайт Макса (F1DevBin) на 7 языках: проекты, инструменты и заметки. Собирается скриптом `build.py`, публикуется через GitHub Pages.
