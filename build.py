@@ -101,6 +101,11 @@ T = {
  "grbl_proof": "The [firmware page](grbl_live) flashes the board and sets up Wi-Fi in one go and answers common questions; the README lists the [safety rules](grbl_safety).",
  "grbl_cap": "The bridge’s web panel. Everything in the screenshot is example data.",
  "grbl_alt": "GRBL Wi-Fi Bridge web panel: machine status, STOP button and GRBL console",
+ "svm_what": "A self-hosted dashboard for Linux and ARM servers: CPU, RAM, disks, network, ARP scan, hourly speedtest and service status in one PHP page.",
+ "svm_story": "It started as one page for my own home servers — a Banana Pi, an Intel NUC and a couple of laptops — because checking CPU, disks and traffic meant five terminal commands. Over time it grew an ARP scanner, speedtest history, traffic charts and a service panel. It runs on the same cheap hardware as the rest of my setup and needs no build step.",
+ "svm_proof": "Runs on x86_64, armhf and arm64; the web server user can run exactly one root command, a fixed ARP-scan wrapper. The source is on [GitHub](svm_repo).",
+ "svm_cap": "SVM Monitor on a home server: resources, traffic and connections.",
+ "svm_alt": "SVM Monitor dashboard with system resources, network traffic and active connections",
  "grbl_cta": "Flash the firmware",
  "how_h": "How I work",
  "how": [
@@ -185,6 +190,11 @@ T = {
  "grbl_proof": "[Страница прошивки](grbl_live) за один раз прошивает плату и настраивает Wi-Fi и отвечает на частые вопросы, а в README описаны [правила безопасности](grbl_safety).",
  "grbl_cap": "Веб-панель моста. Всё на снимке — пример данных.",
  "grbl_alt": "Веб-панель GRBL Wi-Fi Bridge: состояние станка, кнопка СТОП и консоль GRBL",
+ "svm_what": "Дашборд для Linux- и ARM-серверов: процессор, память, диски, сеть, ARP-скан, почасовой speedtest и состояние служб на одной PHP-странице.",
+ "svm_story": "Начиналось всё с одной страницы для моих домашних серверов — Banana Pi, Intel NUC и пары ноутбуков: проверять процессор, диски и трафик пятью командами в терминале надоело. Постепенно появились ARP-сканер, история speedtest, графики трафика и панель служб. Работает на том же недорогом железе, что и остальная инфраструктура, и не требует сборки.",
+ "svm_proof": "Работает на x86_64, armhf и arm64; веб-пользователь может запустить от root ровно одну команду — фиксированную обёртку ARP-скана. Исходники — на [GitHub](svm_repo).",
+ "svm_cap": "SVM Monitor на домашнем сервере: ресурсы, трафик и подключения.",
+ "svm_alt": "Дашборд SVM Monitor: ресурсы системы, сетевой трафик и активные подключения",
  "grbl_cta": "Прошить плату",
  "how_h": "Как я работаю",
  "how": [
@@ -271,6 +281,11 @@ T = {
  "grbl_proof": "La [página del firmware](grbl_live) graba la placa y configura el Wi-Fi de una vez y responde a las preguntas frecuentes; el README recoge las [reglas de seguridad](grbl_safety).",
  "grbl_cap": "El panel web del puente. Todo en la captura son datos de ejemplo.",
  "grbl_alt": "Panel web de GRBL Wi-Fi Bridge: estado de la máquina, botón STOP y consola GRBL",
+ "svm_what": "Un panel autoalojado para servidores Linux y ARM: CPU, RAM, discos, red, escaneo ARP, test de velocidad cada hora y estado de los servicios en una sola página PHP.",
+ "svm_story": "Empezó como una página para mis propios servidores domésticos — una Banana Pi, un Intel NUC y un par de portátiles — porque revisar CPU, discos y tráfico suponía cinco comandos en la terminal. Con el tiempo añadí un escáner ARP, el historial de speedtest, gráficas de tráfico y un panel de servicios. Funciona en el mismo hardware barato que el resto de mi infraestructura y no necesita compilación.",
+ "svm_proof": "Funciona en x86_64, armhf y arm64; el usuario del servidor web solo puede ejecutar un comando como root, un envoltorio fijo para el escaneo ARP. El código está en [GitHub](svm_repo).",
+ "svm_cap": "SVM Monitor en un servidor doméstico: recursos, tráfico y conexiones.",
+ "svm_alt": "Panel SVM Monitor con recursos del sistema, tráfico de red y conexiones activas",
  "grbl_cta": "Grabar el firmware",
  "how_h": "Cómo trabajo",
  "how": [
@@ -355,6 +370,11 @@ T = {
  "grbl_proof": "A [página do firmware](grbl_live) grava a placa e configura o Wi-Fi de uma vez e responde às perguntas frequentes; o README traz as [regras de segurança](grbl_safety).",
  "grbl_cap": "O painel web da ponte. Tudo na captura são dados de exemplo.",
  "grbl_alt": "Painel web do GRBL Wi-Fi Bridge: estado da máquina, botão STOP e console GRBL",
+ "svm_what": "Um painel auto-hospedado para servidores Linux e ARM: CPU, RAM, discos, rede, varredura ARP, teste de velocidade de hora em hora e status dos serviços em uma única página PHP.",
+ "svm_story": "Começou como uma página para meus próprios servidores domésticos — um Banana Pi, um Intel NUC e alguns notebooks — porque conferir CPU, discos e tráfego exigia cinco comandos no terminal. Com o tempo ganhou um scanner ARP, histórico de speedtest, gráficos de tráfego e um painel de serviços. Roda no mesmo hardware barato do resto da minha infraestrutura e não precisa de build.",
+ "svm_proof": "Roda em x86_64, armhf e arm64; o usuário do servidor web só pode executar um comando como root, um wrapper fixo para a varredura ARP. O código está no [GitHub](svm_repo).",
+ "svm_cap": "SVM Monitor em um servidor doméstico: recursos, tráfego e conexões.",
+ "svm_alt": "Painel SVM Monitor com recursos do sistema, tráfego de rede e conexões ativas",
  "grbl_cta": "Gravar o firmware",
  "how_h": "Como eu trabalho",
  "how": [
@@ -439,6 +459,11 @@ T = {
  "grbl_proof": "[Yazılım sayfası](grbl_live) kartı yazar ve Wi-Fi’yi tek seferde kurar, sık sorulan soruları yanıtlar; README’de [güvenlik kuralları](grbl_safety) yer alır.",
  "grbl_cap": "Köprünün web paneli. Ekran görüntüsündeki her şey örnek veridir.",
  "grbl_alt": "GRBL Wi-Fi Bridge web paneli: makine durumu, STOP düğmesi ve GRBL konsolu",
+ "svm_what": "Linux ve ARM sunucular için kendi sunucunuzda barındırılan panel: CPU, RAM, diskler, ağ, ARP taraması, saatlik hız testi ve servis durumu tek bir PHP sayfasında.",
+ "svm_story": "Kendi ev sunucularım için tek bir sayfa olarak başladı — bir Banana Pi, bir Intel NUC ve birkaç dizüstü — çünkü CPU, disk ve trafiği kontrol etmek beş ayrı terminal komutu demekti. Zamanla ARP tarayıcı, hız testi geçmişi, trafik grafikleri ve servis paneli eklendi. Altyapımın geri kalanıyla aynı ucuz donanımda çalışır ve derleme gerektirmez.",
+ "svm_proof": "x86_64, armhf ve arm64 üzerinde çalışır; web sunucusu kullanıcısı root olarak yalnızca tek bir komut çalıştırabilir: sabit ARP tarama sarmalayıcısı. Kaynak kodu [GitHub](svm_repo) üzerinde.",
+ "svm_cap": "Bir ev sunucusunda SVM Monitor: kaynaklar, trafik ve bağlantılar.",
+ "svm_alt": "SVM Monitor paneli: sistem kaynakları, ağ trafiği ve etkin bağlantılar",
  "grbl_cta": "Yazılımı yükle",
  "how_h": "Nasıl çalışıyorum",
  "how": [
@@ -521,6 +546,11 @@ T = {
  "grbl_proof": "[Trang firmware](grbl_live) nạp firmware và cài Wi-Fi trong một lần, kèm phần hỏi đáp; README nêu [các quy tắc an toàn](grbl_safety).",
  "grbl_cap": "Bảng điều khiển web của cầu nối. Mọi thứ trong ảnh là dữ liệu mẫu.",
  "grbl_alt": "Bảng điều khiển web GRBL Wi-Fi Bridge: trạng thái máy, nút STOP và console GRBL",
+ "svm_what": "Bảng điều khiển tự lưu trữ cho máy chủ Linux và ARM: CPU, RAM, ổ đĩa, mạng, quét ARP, đo tốc độ mỗi giờ và trạng thái dịch vụ trên một trang PHP.",
+ "svm_story": "Khởi đầu là một trang cho các máy chủ tại nhà của tôi — một Banana Pi, một Intel NUC và vài laptop — vì kiểm tra CPU, ổ đĩa và lưu lượng phải gõ năm lệnh terminal. Dần dần nó có thêm trình quét ARP, lịch sử speedtest, biểu đồ lưu lượng và bảng dịch vụ. Chạy trên phần cứng rẻ như phần còn lại của hệ thống và không cần build.",
+ "svm_proof": "Chạy trên x86_64, armhf và arm64; người dùng máy chủ web chỉ chạy được đúng một lệnh root — trình bao quét ARP cố định. Mã nguồn trên [GitHub](svm_repo).",
+ "svm_cap": "SVM Monitor trên máy chủ tại nhà: tài nguyên, lưu lượng và kết nối.",
+ "svm_alt": "Bảng điều khiển SVM Monitor với tài nguyên hệ thống, lưu lượng mạng và kết nối đang hoạt động",
  "grbl_cta": "Nạp firmware",
  "how_h": "Cách tôi làm việc",
  "how": [
@@ -593,6 +623,11 @@ T = {
  "grbl_proof": "[固件页面](grbl_live)一次完成烧录和 Wi-Fi 设置，并解答常见问题；README 里写明了[安全规则](grbl_safety)。",
  "grbl_cap": "桥接器的网页面板。截图中的内容都是示例数据。",
  "grbl_alt": "GRBL Wi-Fi Bridge 网页面板：机器状态、STOP 按钮和 GRBL 控制台",
+ "svm_what": "自托管的 Linux 与 ARM 服务器面板：CPU、内存、磁盘、网络、ARP 扫描、每小时测速和服务状态，全部在一个 PHP 页面里。",
+ "svm_story": "最初只是为我家里的服务器写的一个页面——一台香蕉派、一台 Intel NUC 和几台笔记本——因为查看 CPU、磁盘和流量要敲五条终端命令。后来越加越多：ARP 扫描、测速历史、流量图表和服务面板。它跑在我其余基础设施同样的廉价硬件上，不需要构建。",
+ "svm_proof": "支持 x86_64、armhf 和 arm64；Web 用户只能以 root 运行一条固定命令——ARP 扫描包装脚本。源码在 [GitHub](svm_repo)。",
+ "svm_cap": "家用服务器上的 SVM Monitor：资源、流量与连接。",
+ "svm_alt": "SVM Monitor 面板：系统资源、网络流量和活动连接",
  "grbl_cta": "烧录固件",
  "how_h": "我怎么做事",
  "how": [
@@ -755,6 +790,7 @@ def links(lang: str) -> dict:
         "c6_issues": f"{GH}/c6-zigbee-stick/issues",
         "grbl_live": f"{BASE}grbl-wifi-bridge/" + ("ru/" if lang == "ru" else ""),
         "grbl_repo": f"{GH}/grbl-wifi-bridge", "grbl_issues": f"{GH}/grbl-wifi-bridge/issues",
+        "svm_repo": f"{GH}/svm-monitor", "svm_issues": f"{GH}/svm-monitor/issues",
         "grbl_safety": (f"{GH}/grbl-wifi-bridge/blob/main/README.ru.md#безопасность" if lang == "ru"
                         else f"{GH}/grbl-wifi-bridge#safety-notes"),
         "gh": GH, "src": f"{GH}/f1devbin.github.io",
@@ -891,7 +927,7 @@ def page(lang: str, css_ver: str, now: str) -> str:
                 f'<h3 id="{pid}-h">{e(name)}</h3>\n'
                 f'<p class="what">{r(s[pid + "_what"])}</p>\n<p>{r(s[pid + "_story"])}</p>\n'
                 f'<p>{r(s[pid + "_proof"])}</p>\n'
-                f'<p class="actions"><a class="btn primary" href="{e(L[pid + "_live"])}">{e(s[pid + "_cta"])}</a> '
+                f'<p class="actions">{(f'<a class="btn primary" href="{e(L[pid + "_live"])}">{e(s[pid + "_cta"])}</a> ' if L.get(pid + "_live") else "")}'
                 f'<a class="btn" href="{e(L[pid + "_repo"])}">{e(s["source"])}</a></p>\n</div>\n'
                 f'<figure class="shot{" tall" if pid in TALL else ""}">{img}'
                 f'<figcaption>{e(s[pid + "_cap"])}</figcaption></figure>\n</article>')
@@ -927,6 +963,7 @@ def page(lang: str, css_ver: str, now: str) -> str:
 {project("myip", "My IP & Geo")}
 {project("c6", "C6 Zigbee Stick")}
 {project("grbl", "GRBL Wi-Fi Bridge")}
+{project("svm", "SVM Monitor")}
 </div>
 </section>
 <section aria-labelledby="how">
