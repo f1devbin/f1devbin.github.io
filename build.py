@@ -30,8 +30,8 @@ PROJECT_SITEMAPS = ["Crypto-Research-Labs/sitemap.xml", "telegram-bot-manager/si
 TALL = {"myip"}  # portrait screenshots, shown narrower
 TBM_LANGS = ("ru", "es", "pt", "zh")  # Telegram Bot Manager has these besides English
 # connect-src only lets audit tools (Lighthouse) read robots.txt; the page itself has no scripts
-CSP = ("default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; "
-       "base-uri 'none'; form-action 'none'")
+CSP = ("default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; "
+       "connect-src 'self'; base-uri 'none'; form-action 'none'")
 
 # image sizes, written by tools/images.py (width and height attributes keep the layout from jumping)
 SIZES_FILE = ROOT / "assets" / "sizes.json"
@@ -838,6 +838,7 @@ def head(lang: str, title: str, desc: str, up: str, css_ver: str, canonical: str
         f'<link rel="preload" href="{up}assets/fonts/ibm-plex-sans-{font}-400-normal.woff2" as="font" '
         'type="font/woff2" crossorigin>',
         f'<link rel="stylesheet" href="{up}assets/site.css?v={css_ver}">',
+        f'<script src="{up}assets/lang.js" defer></script>',
     ]
     return "\n".join(parts) + "\n" + extra
 
@@ -911,7 +912,7 @@ def page(lang: str, css_ver: str, now: str) -> str:
     current = ' aria-current="page"'
     langs = "".join(
         f'<li><a href="{up}{"" if c == "en" else c + "/"}" hreflang="{LANGS[c][1]}" lang="{LANGS[c][1]}"'
-        f'{current if c == lang else ""}>{e(LANGS[c][0])}</a></li>' for c in LANGS)
+        f' data-lang="{c}"{current if c == lang else ""}>{e(LANGS[c][0])}</a></li>' for c in LANGS)
 
     def project(pid: str, name: str) -> str:
         w, h = SIZES[pid]
