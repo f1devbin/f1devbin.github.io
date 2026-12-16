@@ -15,13 +15,12 @@
 <link rel="alternate" hreflang="vi" href="https://f1devbin.github.io/vi/">
 <link rel="alternate" hreflang="zh-Hans" href="https://f1devbin.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://f1devbin.github.io/">
-<meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0f1b2d" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0c0e">
 <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="preload" href="../assets/fonts/ibm-plex-sans-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=d6c48134">
+<link rel="preload" href="../assets/fonts/ibm-plex-mono-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=842e2151">
 <script src="../assets/lang.js" defer></script>
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="yandex-verification" content="4f22505e8f5ccd1a">
@@ -40,119 +39,191 @@
 <meta property="og:image" content="https://f1devbin.github.io/assets/og/ru.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Привет, я Макс. Программист и инженер-электроник.">
+<meta property="og:image:alt" content="Небольшие инструменты для моих серверов. Программист и инженер-электроник.">
 <meta property="profile:username" content="f1devbin">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://f1devbin.github.io/ru/", "name": "Макс (f1devbin): программист и инженер-электроник", "inLanguage": "ru", "dateModified": "2026-12-16T04:24:28+00:00", "mainEntity": {"@type": "Person", "@id": "https://f1devbin.github.io/#max", "name": "Max", "alternateName": "f1devbin", "url": "https://f1devbin.github.io/", "jobTitle": "Инженер-электроник", "description": "По образованию я программист, а уже много лет работаю инженером-электроником. Программы пишу в основном для себя, под задачи, которые у меня действительно возникают. Когда инструмент оказывается полезен не только мне, я привожу его в порядок, пишу тесты и документацию и выкладываю в открытый доступ.", "knowsLanguage": ["ru", "en"], "knowsAbout": ["Electronics", "PHP", "Python", "Telegram Bot API", "KDE Plasma", "Linux servers", "Backtesting"], "sameAs": ["https://github.com/f1devbin"]}}, {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Dataset", "name": "Crypto Research Labs", "url": "https://f1devbin.github.io/Crypto-Research-Labs/ru/", "description": "Открытая лаборатория, где я проверяю торговые идеи для криптовалют и публикую все результаты, включая провалы. Началось всё с моего торгового бота. Я прогнал его 7 649 сигналов на реальных ценах, и оказалось, что направление он угадывал хуже подброшенной монетки. Хорошо, что торговал он только на тестовой бирже. Подкручивать его, пока бэктест не станет красивым, я не стал, а сделал лабораторию, где такой фокус не пройдёт: каждая идея записывается и запечатывается хешем до проверки, комиссии учитываются всегда, а GitHub Actions по расписанию перепроверяют всё на новых данных. Большинство идей проверку не проходят, и провалы описаны так же подробно, как удачи.", "creator": {"@id": "https://f1devbin.github.io/#max"}, "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "sameAs": "https://github.com/f1devbin/Crypto-Research-Labs"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareSourceCode", "name": "Telegram Bot Manager", "url": "https://f1devbin.github.io/telegram-bot-manager/ru/", "description": "Бесплатная страница, чтобы настроить Telegram-бота прямо в браузере: вебхуки, команды, имя и описание, аватар, кнопку меню и права администратора.", "codeRepository": "https://github.com/f1devbin/telegram-bot-manager", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareSourceCode", "name": "My IP & Geo", "url": "https://github.com/f1devbin/my-ip-geo-plasma6", "description": "Виджет для KDE Plasma 6: внешний IP и страна, локальные интерфейсы, сканер сети с проверкой портов, диагностика, тест скорости, трафик по приложениям и монитор устройств.", "codeRepository": "https://github.com/f1devbin/my-ip-geo-plasma6", "programmingLanguage": ["QML", "JavaScript"], "runtimePlatform": "KDE Plasma 6", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareSourceCode", "name": "C6 Zigbee Stick", "url": "https://f1devbin.github.io/c6-zigbee-stick/ru/", "description": "Превращает недорогую плату ESP32-C6 в Zigbee-координатор для Home Assistant: прошить из браузера, вставить в USB, нажать «Добавить».", "codeRepository": "https://github.com/f1devbin/c6-zigbee-stick", "programmingLanguage": "Python", "runtimePlatform": "Home Assistant", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareSourceCode", "name": "GRBL Wi-Fi Bridge", "url": "https://f1devbin.github.io/grbl-wifi-bridge/ru/", "description": "Управление GRBL-гравером или фрезером по Wi-Fi: ESP32-S3 подключается к USB-порту станка, а LightBurn работает с ней по сети.", "codeRepository": "https://github.com/f1devbin/grbl-wifi-bridge", "programmingLanguage": ["C", "JavaScript"], "runtimePlatform": "ESP32-S3", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://f1devbin.github.io/ru/", "name": "Макс (f1devbin): программист и инженер-электроник", "inLanguage": "ru", "dateModified": "2026-12-16T04:32:00+00:00", "mainEntity": {"@type": "Person", "@id": "https://f1devbin.github.io/#max", "name": "Max", "alternateName": "f1devbin", "url": "https://f1devbin.github.io/", "jobTitle": "Инженер-электроник", "description": "По образованию я программист, а уже много лет работаю инженером-электроником. Программы пишу в основном для себя, под задачи, которые у меня действительно возникают. Когда инструмент оказывается полезен не только мне, я привожу его в порядок, пишу тесты и документацию и выкладываю в открытый доступ.", "knowsLanguage": ["ru", "en"], "knowsAbout": ["Electronics", "PHP", "Python", "Telegram Bot API", "KDE Plasma", "Linux servers", "Backtesting"], "sameAs": ["https://github.com/f1devbin"]}}, {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Dataset", "name": "Crypto Research Labs", "url": "https://f1devbin.github.io/Crypto-Research-Labs/ru/", "description": "Открытая лаборатория, где я проверяю торговые идеи для криптовалют и публикую все результаты, включая провалы. Началось всё с моего торгового бота. Я прогнал его 7 649 сигналов на реальных ценах, и оказалось, что направление он угадывал хуже подброшенной монетки. Хорошо, что торговал он только на тестовой бирже. Подкручивать его, пока бэктест не станет красивым, я не стал, а сделал лабораторию, где такой фокус не пройдёт: каждая идея записывается и запечатывается хешем до проверки, комиссии учитываются всегда, а GitHub Actions по расписанию перепроверяют всё на новых данных. Большинство идей проверку не проходят, и провалы описаны так же подробно, как удачи.", "creator": {"@id": "https://f1devbin.github.io/#max"}, "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "sameAs": "https://github.com/f1devbin/Crypto-Research-Labs"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareSourceCode", "name": "Telegram Bot Manager", "url": "https://f1devbin.github.io/telegram-bot-manager/ru/", "description": "Бесплатная страница, чтобы настроить Telegram-бота прямо в браузере: вебхуки, команды, имя и описание, аватар, кнопку меню и права администратора.", "codeRepository": "https://github.com/f1devbin/telegram-bot-manager", "programmingLanguage": "JavaScript", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareSourceCode", "name": "My IP & Geo", "url": "https://github.com/f1devbin/my-ip-geo-plasma6", "description": "Виджет для KDE Plasma 6: внешний IP и страна, локальные интерфейсы, сканер сети с проверкой портов, диагностика, тест скорости, трафик по приложениям и монитор устройств.", "codeRepository": "https://github.com/f1devbin/my-ip-geo-plasma6", "programmingLanguage": ["QML", "JavaScript"], "runtimePlatform": "KDE Plasma 6", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareSourceCode", "name": "C6 Zigbee Stick", "url": "https://f1devbin.github.io/c6-zigbee-stick/ru/", "description": "Превращает недорогую плату ESP32-C6 в Zigbee-координатор для Home Assistant: прошить из браузера, вставить в USB, нажать «Добавить».", "codeRepository": "https://github.com/f1devbin/c6-zigbee-stick", "programmingLanguage": "Python", "runtimePlatform": "Home Assistant", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareSourceCode", "name": "GRBL Wi-Fi Bridge", "url": "https://f1devbin.github.io/grbl-wifi-bridge/ru/", "description": "Управление GRBL-гравером или фрезером по Wi-Fi: ESP32-S3 подключается к USB-порту станка, а LightBurn работает с ней по сети.", "codeRepository": "https://github.com/f1devbin/grbl-wifi-bridge", "programmingLanguage": ["C", "JavaScript"], "runtimePlatform": "ESP32-S3", "license": "https://opensource.org/licenses/MIT", "author": {"@id": "https://f1devbin.github.io/#max"}}}]}]</script>
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="./">f1devbin</a>
-<nav aria-label="Язык"><ul class="langs"><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">Русский</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">中文</a></li></ul></nav>
+<a class="brand" href="./"><span class="ps" aria-hidden="true">$</span> f1devbin</a>
+<nav class="sections" aria-label="Разделы">
+<a href="#projects">проекты</a>
+<a href="#runs">лаборатория</a>
+<a href="#how">как я работаю</a>
+<a href="#stack">стек</a>
+<a href="#contact">контакты</a>
+</nav>
+<div class="tools">
+<nav aria-label="Язык"><details class="langs-menu"><summary>Русский</summary><ul class="langs"><li><a href="../" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="../ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">Русский</a></li><li><a href="../es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português</a></li><li><a href="../tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="../vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">中文</a></li></ul></details></nav>
+<a class="gh" href="https://github.com/f1devbin">GitHub&nbsp;↗</a>
+</div>
 </div></header>
-<main id="main" class="wrap">
-<section class="hero" aria-labelledby="hi">
-<div class="hello"><img class="cat" src="../assets/cat.webp" srcset="../assets/cat-240.webp 240w, ../assets/cat.webp 384w" sizes="(max-width: 380px) 106px, (max-width: 760px) 124px, 216px" width="384" height="511" alt="Нарисованный кот в костюме пингвина показывает лапой на приветствие" fetchpriority="high"><h1 id="hi">Привет, я Макс</h1></div>
-<div class="intro">
-<p class="lead">По образованию я программист, а уже много лет работаю инженером-электроником. Программы пишу в основном для себя, под задачи, которые у меня действительно возникают.</p>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hi">
+<div class="win">
+<div class="win-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="win-title">max@f1devbin: ~</span></div>
+<div class="win-body">
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> whoami</p>
+<p class="who">max <span class="dim">(f1devbin)</span> — Программист и инженер-электроник</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> cat mission.txt</p>
+<h1 id="hi">Небольшие инструменты для моих серверов.</h1>
+<p class="lead">Я Макс (f1devbin) — программист и инженер-электроник. Делаю инструменты, которые нужны моей домашней лаборатории, затем привожу их в порядок, документирую и публикую.</p>
+<div class="cta">
+<a class="btn primary" href="#projects">Смотреть проекты</a>
+<a class="btn" href="https://github.com/f1devbin">GitHub</a>
+</div>
+<ul class="facts">
+<li><b>6</b> проектов</li>
+<li><b>7</b> языков</li>
+<li>лицензия MIT</li>
+<li><b>2022</b> домашняя лаборатория</li>
+</ul>
+</div>
+</div>
+<div class="cat-wrap">
+<pre class="cat" role="img" aria-label="ASCII-рисунок кота — маскот сайта">    /\_/\
+   ( o.o )
+    &gt; ^ &lt;
+   /|   |\
+  (_|   |_)</pre>
+<p class="cat-note" aria-hidden="true">// mascot, ASCII edition <span class="cursor"></span></p>
+</div>
+</section>
+
+<section id="about" class="wrap" aria-labelledby="about-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat about.txt</p>
+<h2 id="about-h">О себе</h2>
+<div class="about">
+<p>По образованию я программист, а уже много лет работаю инженером-электроником. Программы пишу в основном для себя, под задачи, которые у меня действительно возникают.</p>
 <p>Когда инструмент оказывается полезен не только мне, я привожу его в порядок, пишу тесты и документацию и выкладываю в открытый доступ.</p>
 <p>А ещё я люблю котиков. Вот этот, в костюме пингвина, живёт в иконке моего виджета для KDE.</p>
 </div>
 </section>
-<section aria-labelledby="projects">
-<h2 id="projects">Мои проекты</h2>
+
+<section id="projects" class="wrap" aria-labelledby="projects-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> ls projects/</p>
+<h2 id="projects-h">Мои проекты</h2>
 <div class="projects">
-<article class="project" id="crl" aria-labelledby="crl-h">
-<div>
+<article class="card" id="crl" aria-labelledby="crl-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/crl</span></div>
+<div class="card-body">
 <h3 id="crl-h">Crypto Research Labs</h3>
 <p class="what">Открытая лаборатория, где я проверяю торговые идеи для криптовалют и публикую все результаты, включая провалы.</p>
 <p>Началось всё с моего торгового бота. Я прогнал его 7 649 сигналов на реальных ценах, и оказалось, что направление он угадывал хуже подброшенной монетки. Хорошо, что торговал он только на тестовой бирже. Подкручивать его, пока бэктест не станет красивым, я не стал, а сделал лабораторию, где такой фокус не пройдёт: каждая идея записывается и запечатывается хешем до проверки, комиссии учитываются всегда, а GitHub Actions по расписанию перепроверяют всё на новых данных. Большинство идей проверку не проходят, и провалы описаны так же подробно, как удачи.</p>
-<p>Как устроена проверка, объяснено в <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/about.html#methodology">методике</a>, все результаты собраны на <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/research.html#all">странице исследований</a>, а для тех, кто только начинает, есть <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/course.html">курс для новичков</a> на семи языках.</p>
-<p class="actions"><a class="btn primary" href="https://f1devbin.github.io/Crypto-Research-Labs/ru/">Открыть дашборд</a> <a class="btn" href="https://github.com/f1devbin/Crypto-Research-Labs">Исходный код</a></p>
+<p class="proof">Как устроена проверка, объяснено в <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/about.html#methodology">методике</a>, все результаты собраны на <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/research.html#all">странице исследований</a>, а для тех, кто только начинает, есть <a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/course.html">курс для новичков</a> на семи языках.</p>
+<div class="tags"><span>Python</span><span>GitHub Actions</span><span>LLM</span></div>
+<figure class="shot"><img src="../assets/crl-1280.webp" srcset="../assets/crl-640.webp 640w, ../assets/crl-960.webp 960w, ../assets/crl-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="1280" height="600" alt="Дашборд Crypto Research Labs: проверено 30 торговых идей, прошли 2" loading="lazy" decoding="async"><figcaption>Дашборд 28 октября 2026 года.</figcaption></figure>
+<div class="links"><a href="https://f1devbin.github.io/Crypto-Research-Labs/ru/">Открыть дашборд&nbsp;↗</a><a href="https://github.com/f1devbin/Crypto-Research-Labs">Исходный код&nbsp;↗</a></div>
 </div>
-<figure class="shot"><img src="../assets/crl-1280.webp" srcset="../assets/crl-640.webp 640w, ../assets/crl-960.webp 960w, ../assets/crl-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="1280" height="600" alt="Дашборд Crypto Research Labs: проверено 30 торговых идей, прошли 2" loading="lazy" decoding="async"><figcaption>Дашборд 28 октября 2026 года.</figcaption></figure>
 </article>
-<article class="project" id="tbm" aria-labelledby="tbm-h">
-<div>
-<h3 id="tbm-h">Telegram Bot Manager</h3>
-<p class="what">Бесплатная страница, чтобы настроить Telegram-бота прямо в браузере: вебхуки, команды, имя и описание, аватар, кнопку меню и права администратора.</p>
-<p>У меня несколько своих ботов, и раньше каждая смена вебхука означала очередную команду curl с токеном бота в терминале. Теперь это пара кликов. Сервера у страницы нет. Запросы идут из вашего браузера прямо в Telegram, токен хранится только в открытой вкладке, если вы сами не попросите браузер его запомнить, а строгая политика CSP не пускает на страницу чужие скрипты. Ни аналитики, ни счётчиков. Работает на пяти языках и на телефоне.</p>
-<p>Есть пошаговые инструкции: как <a href="https://f1devbin.github.io/telegram-bot-manager/ru/set-webhook/">установить вебхук</a>, <a href="https://f1devbin.github.io/telegram-bot-manager/ru/webhook-info/">проверить его через getWebhookInfo</a> и <a href="https://f1devbin.github.io/telegram-bot-manager/ru/delete-webhook/">удалить</a>, а также про <a href="https://f1devbin.github.io/telegram-bot-manager/ru/bot-commands/">редактор команд бота</a>. Как защищён токен, описано в разделе <a href="https://github.com/f1devbin/telegram-bot-manager/blob/main/README.ru.md#безопасность">«Безопасность»</a> в README.</p>
-<p class="actions"><a class="btn primary" href="https://f1devbin.github.io/telegram-bot-manager/ru/">Открыть Bot Manager</a> <a class="btn" href="https://github.com/f1devbin/telegram-bot-manager">Исходный код</a></p>
-</div>
-<figure class="shot"><img src="../assets/tbm-1280.webp" srcset="../assets/tbm-640.webp 640w, ../assets/tbm-960.webp 960w, ../assets/tbm-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="1280" height="640" alt="Telegram Bot Manager: состояние вебхука демо-бота и последняя ошибка доставки" loading="lazy" decoding="async"><figcaption>Демо-бот, все данные на снимке вымышленные.</figcaption></figure>
-</article>
-<article class="project" id="myip" aria-labelledby="myip-h">
-<div>
-<h3 id="myip-h">My IP &amp; Geo</h3>
-<p class="what">Виджет для KDE Plasma 6: внешний IP и страна, локальные интерфейсы, сканер сети с проверкой портов, диагностика, тест скорости, трафик по приложениям и монитор устройств.</p>
-<p>Мне хотелось одним взглядом видеть, из какой страны я выхожу в интернет и правда ли включён VPN. Со временем туда переехали и утилиты, которые я раньше запускал в терминале. Когда пропадает интернет, диагностика простыми словами говорит, где оборвалась цепочка: в подключении, на роутере, в DNS или дальше. В Kubuntu ему не нужны права root и не нужно ничего доустанавливать, телеметрии нет.</p>
-<p>Все внешние сервисы, к которым он обращается, и зачем, перечислены в <a href="https://github.com/f1devbin/my-ip-geo-plasma6#network-access-and-privacy">README</a> (на английском).</p>
-<p class="actions"><a class="btn primary" href="https://github.com/f1devbin/my-ip-geo-plasma6/releases/latest">Скачать виджет</a> <a class="btn" href="https://github.com/f1devbin/my-ip-geo-plasma6">Исходный код</a></p>
-</div>
-<figure class="shot tall"><img src="../assets/myip.webp" width="416" height="607" alt="Виджет My IP &amp; Geo: внешний IP, местоположение, провайдер, загрузка системы и трафик" loading="lazy" decoding="async"><figcaption>IP-адрес на снимке принадлежит VPN-серверу.</figcaption></figure>
-</article>
-<article class="project" id="c6" aria-labelledby="c6-h">
-<div>
-<h3 id="c6-h">C6 Zigbee Stick</h3>
-<p class="what">Превращает недорогую плату ESP32-C6 в Zigbee-координатор для Home Assistant: прошить из браузера, вставить в USB, нажать «Добавить».</p>
-<p>Покупные Zigbee-стики Home Assistant узнаёт по имени USB-устройства, а все ESP32-C6 называются одинаково, поэтому самодельный координатор приходилось настраивать руками в конфигах. Моя интеграция спрашивает плату по протоколу ZBOSS, действительно ли это координатор, потом сама ставит и настраивает Zigbee2MQTT и перезапускает его, если стик вынули и вставили обратно. Прошивка от Espressif, заливается прямо со страницы, на компьютер ничего ставить не нужно.</p>
-<p>На <a href="https://f1devbin.github.io/c6-zigbee-stick/ru/">странице прошивки</a> есть ответы на частые вопросы, а в README описано, <a href="https://github.com/f1devbin/c6-zigbee-stick/blob/main/README.ru.md#как-это-устроено">как всё устроено</a>.</p>
-<p class="actions"><a class="btn primary" href="https://f1devbin.github.io/c6-zigbee-stick/ru/">Прошить плату</a> <a class="btn" href="https://github.com/f1devbin/c6-zigbee-stick">Исходный код</a></p>
-</div>
-<figure class="shot"><img src="../assets/c6-1280.webp" srcset="../assets/c6-640.webp 640w, ../assets/c6-960.webp 960w, ../assets/c6-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="1280" height="600" alt="Страница прошивки C6 Zigbee Stick с кнопкой установки" loading="lazy" decoding="async"><figcaption>Страница прошивки: плата прошивается одной кнопкой.</figcaption></figure>
-</article>
-<article class="project" id="grbl" aria-labelledby="grbl-h">
-<div>
-<h3 id="grbl-h">GRBL Wi-Fi Bridge</h3>
-<p class="what">Управление GRBL-гравером или фрезером по Wi-Fi: ESP32-S3 подключается к USB-порту станка, а LightBurn работает с ней по сети.</p>
-<p>Любительским лазерным граверам и фрезерам 3018 нужен ноутбук на USB-кабеле прямо рядом со станком. Мост занимает место ноутбука: ESP32-S3 работает как USB host для собственного USB-чипа станка и без изменений передаёт GRBL на TCP-порт, поэтому LightBurn и Universal Gcode Sender работают как раньше. Если связь оборвётся посреди задания, мост остановит станок и выключит лазер. Сам станок переделывать не нужно, а в веб-панели есть большая кнопка СТОП и консоль GRBL.</p>
-<p><a href="https://f1devbin.github.io/grbl-wifi-bridge/ru/">Страница прошивки</a> за один раз прошивает плату и настраивает Wi-Fi и отвечает на частые вопросы, а в README описаны <a href="https://github.com/f1devbin/grbl-wifi-bridge/blob/main/README.ru.md#безопасность">правила безопасности</a>.</p>
-<p class="actions"><a class="btn primary" href="https://f1devbin.github.io/grbl-wifi-bridge/ru/">Прошить плату</a> <a class="btn" href="https://github.com/f1devbin/grbl-wifi-bridge">Исходный код</a></p>
-</div>
-<figure class="shot"><img src="../assets/grbl-1280.webp" srcset="../assets/grbl-640.webp 640w, ../assets/grbl-960.webp 960w, ../assets/grbl-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="1280" height="640" alt="Веб-панель GRBL Wi-Fi Bridge: состояние станка, кнопка СТОП и консоль GRBL" loading="lazy" decoding="async"><figcaption>Веб-панель моста. Всё на снимке — пример данных.</figcaption></figure>
-</article>
-<article class="project" id="svm" aria-labelledby="svm-h">
-<div>
+<article class="card" id="svm" aria-labelledby="svm-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/svm</span></div>
+<div class="card-body">
 <h3 id="svm-h">SVM Monitor</h3>
 <p class="what">Дашборд для Linux- и ARM-серверов: процессор, память, диски, сеть, ARP-скан, почасовой speedtest и состояние служб на одной PHP-странице.</p>
 <p>Начиналось всё с одной страницы для моих домашних серверов — Banana Pi, Intel NUC и пары ноутбуков: проверять процессор, диски и трафик пятью командами в терминале надоело. Постепенно появились ARP-сканер, история speedtest, графики трафика и панель служб. Работает на том же недорогом железе, что и остальная инфраструктура, и не требует сборки.</p>
-<p>Работает на x86_64, armhf и arm64; веб-пользователь может запустить от root ровно одну команду — фиксированную обёртку ARP-скана. Исходники — на <a href="https://github.com/f1devbin/svm-monitor">GitHub</a>.</p>
-<p class="actions"><a class="btn" href="https://github.com/f1devbin/svm-monitor">Исходный код</a></p>
+<p class="proof">Работает на x86_64, armhf и arm64; веб-пользователь может запустить от root ровно одну команду — фиксированную обёртку ARP-скана. Исходники — на <a href="https://github.com/f1devbin/svm-monitor">GitHub</a>.</p>
+<div class="tags"><span>PHP</span><span>nginx / apache2</span><span>MariaDB</span></div>
+<figure class="shot"><img src="../assets/svm-1280.webp" srcset="../assets/svm-640.webp 640w, ../assets/svm-960.webp 960w, ../assets/svm-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="1280" height="672" alt="Дашборд SVM Monitor: ресурсы системы, сетевой трафик и активные подключения" loading="lazy" decoding="async"><figcaption>SVM Monitor на домашнем сервере: ресурсы, трафик и подключения.</figcaption></figure>
+<div class="links"><a href="https://github.com/f1devbin/svm-monitor">Исходный код&nbsp;↗</a></div>
 </div>
-<figure class="shot"><img src="../assets/svm-1280.webp" srcset="../assets/svm-640.webp 640w, ../assets/svm-960.webp 960w, ../assets/svm-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="1280" height="672" alt="Дашборд SVM Monitor: ресурсы системы, сетевой трафик и активные подключения" loading="lazy" decoding="async"><figcaption>SVM Monitor на домашнем сервере: ресурсы, трафик и подключения.</figcaption></figure>
+</article>
+<article class="card" id="tbm" aria-labelledby="tbm-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/tbm</span></div>
+<div class="card-body">
+<h3 id="tbm-h">Telegram Bot Manager</h3>
+<p class="what">Бесплатная страница, чтобы настроить Telegram-бота прямо в браузере: вебхуки, команды, имя и описание, аватар, кнопку меню и права администратора.</p>
+<p>У меня несколько своих ботов, и раньше каждая смена вебхука означала очередную команду curl с токеном бота в терминале. Теперь это пара кликов. Сервера у страницы нет. Запросы идут из вашего браузера прямо в Telegram, токен хранится только в открытой вкладке, если вы сами не попросите браузер его запомнить, а строгая политика CSP не пускает на страницу чужие скрипты. Ни аналитики, ни счётчиков. Работает на пяти языках и на телефоне.</p>
+<p class="proof">Есть пошаговые инструкции: как <a href="https://f1devbin.github.io/telegram-bot-manager/ru/set-webhook/">установить вебхук</a>, <a href="https://f1devbin.github.io/telegram-bot-manager/ru/webhook-info/">проверить его через getWebhookInfo</a> и <a href="https://f1devbin.github.io/telegram-bot-manager/ru/delete-webhook/">удалить</a>, а также про <a href="https://f1devbin.github.io/telegram-bot-manager/ru/bot-commands/">редактор команд бота</a>. Как защищён токен, описано в разделе <a href="https://github.com/f1devbin/telegram-bot-manager/blob/main/README.ru.md#безопасность">«Безопасность»</a> в README.</p>
+<div class="tags"><span>JavaScript</span><span>Bot API</span></div>
+<figure class="shot"><img src="../assets/tbm-1280.webp" srcset="../assets/tbm-640.webp 640w, ../assets/tbm-960.webp 960w, ../assets/tbm-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="1280" height="640" alt="Telegram Bot Manager: состояние вебхука демо-бота и последняя ошибка доставки" loading="lazy" decoding="async"><figcaption>Демо-бот, все данные на снимке вымышленные.</figcaption></figure>
+<div class="links"><a href="https://f1devbin.github.io/telegram-bot-manager/ru/">Открыть Bot Manager&nbsp;↗</a><a href="https://github.com/f1devbin/telegram-bot-manager">Исходный код&nbsp;↗</a></div>
+</div>
+</article>
+<article class="card" id="myip" aria-labelledby="myip-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/myip</span></div>
+<div class="card-body">
+<h3 id="myip-h">My IP &amp; Geo</h3>
+<p class="what">Виджет для KDE Plasma 6: внешний IP и страна, локальные интерфейсы, сканер сети с проверкой портов, диагностика, тест скорости, трафик по приложениям и монитор устройств.</p>
+<p>Мне хотелось одним взглядом видеть, из какой страны я выхожу в интернет и правда ли включён VPN. Со временем туда переехали и утилиты, которые я раньше запускал в терминале. Когда пропадает интернет, диагностика простыми словами говорит, где оборвалась цепочка: в подключении, на роутере, в DNS или дальше. В Kubuntu ему не нужны права root и не нужно ничего доустанавливать, телеметрии нет.</p>
+<p class="proof">Все внешние сервисы, к которым он обращается, и зачем, перечислены в <a href="https://github.com/f1devbin/my-ip-geo-plasma6#network-access-and-privacy">README</a> (на английском).</p>
+<div class="tags"><span>QML</span><span>Plasma 6</span></div>
+<figure class="shot tall"><img src="../assets/myip.webp" width="416" height="607" alt="Виджет My IP &amp; Geo: внешний IP, местоположение, провайдер, загрузка системы и трафик" loading="lazy" decoding="async"><figcaption>IP-адрес на снимке принадлежит VPN-серверу.</figcaption></figure>
+<div class="links"><a href="https://github.com/f1devbin/my-ip-geo-plasma6/releases/latest">Скачать виджет&nbsp;↗</a><a href="https://github.com/f1devbin/my-ip-geo-plasma6">Исходный код&nbsp;↗</a></div>
+</div>
+</article>
+<article class="card" id="c6" aria-labelledby="c6-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/c6</span></div>
+<div class="card-body">
+<h3 id="c6-h">C6 Zigbee Stick</h3>
+<p class="what">Превращает недорогую плату ESP32-C6 в Zigbee-координатор для Home Assistant: прошить из браузера, вставить в USB, нажать «Добавить».</p>
+<p>Покупные Zigbee-стики Home Assistant узнаёт по имени USB-устройства, а все ESP32-C6 называются одинаково, поэтому самодельный координатор приходилось настраивать руками в конфигах. Моя интеграция спрашивает плату по протоколу ZBOSS, действительно ли это координатор, потом сама ставит и настраивает Zigbee2MQTT и перезапускает его, если стик вынули и вставили обратно. Прошивка от Espressif, заливается прямо со страницы, на компьютер ничего ставить не нужно.</p>
+<p class="proof">На <a href="https://f1devbin.github.io/c6-zigbee-stick/ru/">странице прошивки</a> есть ответы на частые вопросы, а в README описано, <a href="https://github.com/f1devbin/c6-zigbee-stick/blob/main/README.ru.md#как-это-устроено">как всё устроено</a>.</p>
+<div class="tags"><span>ESP32-C6</span><span>Zigbee</span><span>HACS</span></div>
+<figure class="shot"><img src="../assets/c6-1280.webp" srcset="../assets/c6-640.webp 640w, ../assets/c6-960.webp 960w, ../assets/c6-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="1280" height="600" alt="Страница прошивки C6 Zigbee Stick с кнопкой установки" loading="lazy" decoding="async"><figcaption>Страница прошивки: плата прошивается одной кнопкой.</figcaption></figure>
+<div class="links"><a href="https://f1devbin.github.io/c6-zigbee-stick/ru/">Прошить плату&nbsp;↗</a><a href="https://github.com/f1devbin/c6-zigbee-stick">Исходный код&nbsp;↗</a></div>
+</div>
+</article>
+<article class="card" id="grbl" aria-labelledby="grbl-h">
+<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="path">~/projects/grbl</span></div>
+<div class="card-body">
+<h3 id="grbl-h">GRBL Wi-Fi Bridge</h3>
+<p class="what">Управление GRBL-гравером или фрезером по Wi-Fi: ESP32-S3 подключается к USB-порту станка, а LightBurn работает с ней по сети.</p>
+<p>Любительским лазерным граверам и фрезерам 3018 нужен ноутбук на USB-кабеле прямо рядом со станком. Мост занимает место ноутбука: ESP32-S3 работает как USB host для собственного USB-чипа станка и без изменений передаёт GRBL на TCP-порт, поэтому LightBurn и Universal Gcode Sender работают как раньше. Если связь оборвётся посреди задания, мост остановит станок и выключит лазер. Сам станок переделывать не нужно, а в веб-панели есть большая кнопка СТОП и консоль GRBL.</p>
+<p class="proof"><a href="https://f1devbin.github.io/grbl-wifi-bridge/ru/">Страница прошивки</a> за один раз прошивает плату и настраивает Wi-Fi и отвечает на частые вопросы, а в README описаны <a href="https://github.com/f1devbin/grbl-wifi-bridge/blob/main/README.ru.md#безопасность">правила безопасности</a>.</p>
+<div class="tags"><span>ESP32-S3</span><span>GRBL</span><span>USB host</span></div>
+<figure class="shot"><img src="../assets/grbl-1280.webp" srcset="../assets/grbl-640.webp 640w, ../assets/grbl-960.webp 960w, ../assets/grbl-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="1280" height="640" alt="Веб-панель GRBL Wi-Fi Bridge: состояние станка, кнопка СТОП и консоль GRBL" loading="lazy" decoding="async"><figcaption>Веб-панель моста. Всё на снимке — пример данных.</figcaption></figure>
+<div class="links"><a href="https://f1devbin.github.io/grbl-wifi-bridge/ru/">Прошить плату&nbsp;↗</a><a href="https://github.com/f1devbin/grbl-wifi-bridge">Исходный код&nbsp;↗</a></div>
+</div>
 </article>
 </div>
 </section>
-<section aria-labelledby="how">
-<h2 id="how">Как я работаю</h2>
-<div class="prose">
-<p>Я не пишу в README того, что не проверил сам. В лаборатории проверка заложена в сам метод, а остальные проекты проверяются автоматически на GitHub Actions.</p>
-<p>Мои проекты ничего о вас не собирают, в них нет ни аналитики, ни cookies, ни рекламы. Эта страница тоже ничего не загружает с чужих сайтов, и это видно по её исходному коду.</p>
-<p>Весь код открыт под лицензией MIT. Документацию я держу в актуальном состоянии, на вопросы и сообщения об ошибках отвечаю.</p>
+
+<section id="runs" class="wrap" aria-labelledby="runs-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> ls nodes/</p>
+<h2 id="runs-h">Где это работает</h2>
+<ul class="runs">
+<li><span class="dot" aria-hidden="true"></span><b>Banana Pi</b><code>skynet</code><span class="role">боты · вебхуки · SVM Monitor</span></li>
+<li><span class="dot" aria-hidden="true"></span><b>Intel NUC</b><code>skynuc</code><span class="role">Home Assistant · mesh · сайты</span></li>
+<li><span class="dot" aria-hidden="true"></span><b>Banana Pi M3</b><code>skynet-m3</code><span class="role">боты · SVM Monitor</span></li>
+<li><span class="dot" aria-hidden="true"></span><b>Ноутбуки</b><code>asus · work</code><span class="role">разработка · SVM Monitor · Plasma</span></li>
+</ul>
+</section>
+
+<section id="how" class="wrap" aria-labelledby="how-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat how.txt</p>
+<h2 id="how-h">Как я работаю</h2>
+<ul class="comments">
+<li><span class="hash" aria-hidden="true">#</span>Я не пишу в README того, что не проверил сам. В лаборатории проверка заложена в сам метод, а остальные проекты проверяются автоматически на GitHub Actions.</li>
+<li><span class="hash" aria-hidden="true">#</span>Мои проекты ничего о вас не собирают, в них нет ни аналитики, ни cookies, ни рекламы. Эта страница тоже ничего не загружает с чужих сайтов, и это видно по её исходному коду.</li>
+<li><span class="hash" aria-hidden="true">#</span>Весь код открыт под лицензией MIT. Документацию я держу в актуальном состоянии, на вопросы и сообщения об ошибках отвечаю.</li>
+</ul>
+</section>
+
+<section id="stack" class="wrap" aria-labelledby="stack-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat stack.txt</p>
+<h2 id="stack-h">С чем я работаю</h2>
+<div class="stack-groups">
+<div class="stack-group"><span class="stack-label">Языки</span><ul class="stack"><li>PHP 8</li><li>Python</li><li>JavaScript</li><li>QML</li></ul></div>
+<div class="stack-group"><span class="stack-label">Базы данных</span><ul class="stack"><li>MariaDB</li><li>SQLite</li></ul></div>
+<div class="stack-group"><span class="stack-label">Серверы и CI</span><ul class="stack"><li>Ubuntu</li><li>Armbian</li><li>Nginx</li><li>systemd</li><li>GitHub Actions</li></ul></div>
 </div>
 </section>
-<section aria-labelledby="stack">
-<h2 id="stack">С чем я работаю</h2>
-<dl class="stack">
-<dt>Языки</dt><dd>PHP 8, Python, JavaScript, QML</dd>
-<dt>Базы данных</dt><dd>MariaDB, SQLite</dd>
-<dt>Серверы и CI</dt><dd>Ubuntu, Armbian, Nginx, systemd, GitHub Actions</dd>
-</dl>
-</section>
-<section aria-labelledby="contact">
-<h2 id="contact">Как со мной связаться</h2>
-<div class="prose">
-<p>Вопросы, ошибки и идеи пишите в issues нужного проекта: <a href="https://github.com/f1devbin/Crypto-Research-Labs/issues">Crypto Research Labs</a>, <a href="https://github.com/f1devbin/telegram-bot-manager/issues">Telegram Bot Manager</a>, <a href="https://github.com/f1devbin/my-ip-geo-plasma6/issues">My IP &amp; Geo</a>, <a href="https://github.com/f1devbin/c6-zigbee-stick/issues">C6 Zigbee Stick</a>, <a href="https://github.com/f1devbin/grbl-wifi-bridge/issues">GRBL Wi-Fi Bridge</a>. Отвечаю по-русски и по-английски.</p>
-</div>
+
+<section id="contact" class="wrap" aria-labelledby="contact-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat contact.txt</p>
+<h2 id="contact-h">Как со мной связаться</h2>
+<p class="contact">Вопросы, ошибки и идеи пишите в issues нужного проекта: <a href="https://github.com/f1devbin/Crypto-Research-Labs/issues">Crypto Research Labs</a>, <a href="https://github.com/f1devbin/telegram-bot-manager/issues">Telegram Bot Manager</a>, <a href="https://github.com/f1devbin/my-ip-geo-plasma6/issues">My IP &amp; Geo</a>, <a href="https://github.com/f1devbin/c6-zigbee-stick/issues">C6 Zigbee Stick</a>, <a href="https://github.com/f1devbin/grbl-wifi-bridge/issues">GRBL Wi-Fi Bridge</a>. Отвечаю по-русски и по-английски.</p>
 </section>
 </main>
 <footer><div class="wrap">
-<p>Эта страница не использует cookies и аналитику и ничего не загружает с других сайтов.</p>
-<p><a href="https://github.com/f1devbin">github.com/f1devbin</a></p>
-<p><a href="https://github.com/f1devbin/f1devbin.github.io">Исходный код страницы</a></p>
-<p>© 2026 Макс (f1devbin)</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> cat footer.txt</p>
+<p class="foot-out">Эта страница не использует cookies и аналитику и ничего не загружает с других сайтов.</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> whoami</p>
+<p class="foot-out">© 2026 Макс (f1devbin) · <a href="https://github.com/f1devbin">github.com/f1devbin</a> · <a href="https://github.com/f1devbin/f1devbin.github.io">Исходный код страницы</a></p>
+<div class="statusbar" aria-hidden="true"><span class="st-main">● main</span><span>f1devbin.github.io</span><span>utf-8 · lf</span></div>
 </div></footer>
 </body>
 </html>

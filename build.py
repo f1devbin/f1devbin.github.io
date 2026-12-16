@@ -647,6 +647,117 @@ T = {
  "nf_title": "页面不存在", "nf_text": "这里没有这个页面，它可能已经搬走了。", "home": "返回首页", "me": "Max"},
 }
 
+# Console-design additions and overrides. The T dict above keeps the long-form
+# text and translations; EXTRA adds the short console strings and overrides h1.
+EXTRA = {
+"en": {
+ "h1": "Small tools for my own servers.",
+ "lead": "I’m Max (f1devbin) — a programmer and electronics engineer. I build the tools my home lab needs, then tidy them up, document them and publish them.",
+ "about_h": "About", "cta_projects": "Explore projects",
+ "fact_projects": "projects", "fact_langs": "languages", "fact_license": "MIT license", "fact_year": "home lab",
+ "cat_art": "ASCII art of a cat, the site mascot", "nav_label": "Sections",
+ "nav_projects": "projects", "nav_runs": "lab", "nav_how": "how", "nav_stack": "stack", "nav_contact": "contact",
+ "runs_h": "Where it runs",
+ "runs": [["Banana Pi", "skynet", "bots · webhooks · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · sites"],
+          ["Banana Pi M3", "skynet-m3", "bots · SVM Monitor"],
+          ["Laptops", "asus · work", "dev · SVM Monitor · Plasma"]],
+},
+"ru": {
+ "h1": "Небольшие инструменты для моих серверов.",
+ "lead": "Я Макс (f1devbin) — программист и инженер-электроник. Делаю инструменты, которые нужны моей домашней лаборатории, затем привожу их в порядок, документирую и публикую.",
+ "about_h": "О себе", "cta_projects": "Смотреть проекты",
+ "fact_projects": "проектов", "fact_langs": "языков", "fact_license": "лицензия MIT", "fact_year": "домашняя лаборатория",
+ "cat_art": "ASCII-рисунок кота — маскот сайта", "nav_label": "Разделы",
+ "nav_projects": "проекты", "nav_runs": "лаборатория", "nav_how": "как я работаю", "nav_stack": "стек", "nav_contact": "контакты",
+ "runs_h": "Где это работает",
+ "runs": [["Banana Pi", "skynet", "боты · вебхуки · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · сайты"],
+          ["Banana Pi M3", "skynet-m3", "боты · SVM Monitor"],
+          ["Ноутбуки", "asus · work", "разработка · SVM Monitor · Plasma"]],
+},
+"es": {
+ "h1": "Pequeñas herramientas para mis propios servidores.",
+ "lead": "Soy Max (f1devbin), programador e ingeniero electrónico. Construyo las herramientas que necesita mi laboratorio doméstico, las ordeno, las documento y las publico.",
+ "about_h": "Sobre mí", "cta_projects": "Ver proyectos",
+ "fact_projects": "proyectos", "fact_langs": "idiomas", "fact_license": "licencia MIT", "fact_year": "laboratorio doméstico",
+ "cat_art": "Dibujo ASCII de un gato, la mascota del sitio", "nav_label": "Secciones",
+ "nav_projects": "proyectos", "nav_runs": "laboratorio", "nav_how": "cómo trabajo", "nav_stack": "stack", "nav_contact": "contacto",
+ "runs_h": "Dónde funciona",
+ "runs": [["Banana Pi", "skynet", "bots · webhooks · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · sitios"],
+          ["Banana Pi M3", "skynet-m3", "bots · SVM Monitor"],
+          ["Portátiles", "asus · work", "desarrollo · SVM Monitor · Plasma"]],
+},
+"pt": {
+ "h1": "Pequenas ferramentas para meus próprios servidores.",
+ "lead": "Sou Max (f1devbin), programador e engenheiro eletrônico. Construo as ferramentas que meu home lab precisa, depois organizo, documento e publico.",
+ "about_h": "Sobre", "cta_projects": "Ver projetos",
+ "fact_projects": "projetos", "fact_langs": "idiomas", "fact_license": "licença MIT", "fact_year": "home lab",
+ "cat_art": "Desenho ASCII de um gato, o mascote do site", "nav_label": "Seções",
+ "nav_projects": "projetos", "nav_runs": "laboratório", "nav_how": "como trabalho", "nav_stack": "stack", "nav_contact": "contato",
+ "runs_h": "Onde roda",
+ "runs": [["Banana Pi", "skynet", "bots · webhooks · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · sites"],
+          ["Banana Pi M3", "skynet-m3", "bots · SVM Monitor"],
+          ["Notebooks", "asus · work", "desenvolvimento · SVM Monitor · Plasma"]],
+},
+"tr": {
+ "h1": "Kendi sunucularım için küçük araçlar.",
+ "lead": "Ben Max (f1devbin), programcı ve elektronik mühendisiyim. Ev laboratuvarımın ihtiyaç duyduğu araçları geliştiriyor, sonra toparlayıp belgeliyor ve yayımlıyorum.",
+ "about_h": "Hakkında", "cta_projects": "Projelere göz at",
+ "fact_projects": "proje", "fact_langs": "dil", "fact_license": "MIT lisansı", "fact_year": "ev laboratuvarı",
+ "cat_art": "Sitenin maskotu olan kedinin ASCII çizimi", "nav_label": "Bölümler",
+ "nav_projects": "projeler", "nav_runs": "laboratuvar", "nav_how": "nasıl çalışıyorum", "nav_stack": "yığın", "nav_contact": "iletişim",
+ "runs_h": "Nerede çalışıyor",
+ "runs": [["Banana Pi", "skynet", "botlar · webhook'lar · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · siteler"],
+          ["Banana Pi M3", "skynet-m3", "botlar · SVM Monitor"],
+          ["Dizüstü bilgisayarlar", "asus · work", "geliştirme · SVM Monitor · Plasma"]],
+},
+"vi": {
+ "h1": "Những công cụ nhỏ cho máy chủ của chính tôi.",
+ "lead": "Tôi là Max (f1devbin), lập trình viên và kỹ sư điện tử. Tôi xây dựng các công cụ mà phòng thí nghiệm tại nhà của mình cần, rồi chỉn chu, viết tài liệu và công khai chúng.",
+ "about_h": "Giới thiệu", "cta_projects": "Xem các dự án",
+ "fact_projects": "dự án", "fact_langs": "ngôn ngữ", "fact_license": "giấy phép MIT", "fact_year": "home lab",
+ "cat_art": "Hình vẽ ASCII một chú mèo — linh vật của trang", "nav_label": "Các mục",
+ "nav_projects": "dự án", "nav_runs": "phòng lab", "nav_how": "cách tôi làm", "nav_stack": "stack", "nav_contact": "liên hệ",
+ "runs_h": "Chạy ở đâu",
+ "runs": [["Banana Pi", "skynet", "bot · webhook · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · trang web"],
+          ["Banana Pi M3", "skynet-m3", "bot · SVM Monitor"],
+          ["Laptop", "asus · work", "phát triển · SVM Monitor · Plasma"]],
+},
+"zh": {
+ "h1": "为我自己的服务器做的小工具。",
+ "lead": "我是 Max（f1devbin），程序员、电子工程师。我为自己的家庭实验室做工具，再把它们整理好、写好文档并公开发布。",
+ "about_h": "关于", "cta_projects": "查看项目",
+ "fact_projects": "个项目", "fact_langs": "种语言", "fact_license": "MIT 许可", "fact_year": "家庭实验室",
+ "cat_art": "网站上吉祥物的 ASCII 猫咪图案", "nav_label": "页面章节",
+ "nav_projects": "项目", "nav_runs": "实验室", "nav_how": "做法", "nav_stack": "技术栈", "nav_contact": "联系",
+ "runs_h": "运行在哪里",
+ "runs": [["Banana Pi", "skynet", "机器人 · webhook · SVM Monitor"],
+          ["Intel NUC", "skynuc", "Home Assistant · mesh · 网站"],
+          ["Banana Pi M3", "skynet-m3", "机器人 · SVM Monitor"],
+          ["笔记本电脑", "asus · work", "开发 · SVM Monitor · Plasma"]],
+},
+}
+
+PROJECT_TAGS = {
+    "crl": ["Python", "GitHub Actions", "LLM"],
+    "tbm": ["JavaScript", "Bot API"],
+    "myip": ["QML", "Plasma 6"],
+    "c6": ["ESP32-C6", "Zigbee", "HACS"],
+    "grbl": ["ESP32-S3", "GRBL", "USB host"],
+    "svm": ["PHP", "nginx / apache2", "MariaDB"],
+}
+
+CAT_ART = r"""    /\_/\
+   ( o.o )
+    &gt; ^ &lt;
+   /|   |\
+  (_|   |_)"""
+
 STACK = ["PHP\u00a08, Python, JavaScript, QML", "MariaDB, SQLite", "Ubuntu, Armbian, Nginx, systemd, GitHub Actions"]
 
 # fontsource subsets of IBM Plex Sans; the browser downloads only the ones a page uses
@@ -662,76 +773,162 @@ FONT_RANGES = {
 PRELOAD = {"ru": "cyrillic", "vi": "vietnamese"}  # the first font each page needs; latin for the rest
 
 CSS = """
-:root{--bg:#0f1b2d;--rule:#33496b;--text:#fff;--text2:#dce6f3;--link:#8fd0ff;--accent:#ffb547;--btn:#8fd0ff;
---btn-text:#0b1626;--shadow:rgba(0,0,0,.5);color-scheme:dark}
-@media (prefers-color-scheme:light){:root{--bg:#f7f9fc;--rule:#bccadb;--text:#0a1424;--text2:#1d2d43;
---link:#084a8e;--accent:#9a4a00;--btn:#084a8e;--btn-text:#fff;--shadow:rgba(16,32,64,.32);color-scheme:light}}
-*,*::before,*::after{box-sizing:border-box}
-html{font-size:112.5%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text2);
-font:400 1rem/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
-html[lang="zh-Hans"] body{font-family:"IBM Plex Sans","PingFang SC","Hiragino Sans GB","Microsoft YaHei",
-"Noto Sans CJK SC","Source Han Sans SC",sans-serif;line-height:1.75}
-html[lang="zh-Hans"] h1{word-break:keep-all}
-h1,h2,h3{color:var(--text);font-weight:700;text-wrap:balance}
-p{text-wrap:pretty}
-a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.2em}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
-.skip{position:absolute;left:-100vw;top:.5rem}
-.skip:focus{left:1rem;z-index:2;background:var(--bg);color:var(--text);padding:.5rem 1rem}
-.top{border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1.5rem;
-padding-top:.5rem;padding-bottom:.5rem}
-.brand{padding:.4rem 0;font-size:1.05rem;font-weight:700;color:var(--text);text-decoration:none}
-.brand:hover{text-decoration:underline}
-.langs{display:flex;flex-wrap:wrap;gap:0 1rem;margin:0;padding:0;list-style:none;font-size:.9rem}
-.langs a{display:inline-block;padding:.4rem 0;color:var(--text2);text-decoration:none}
-.langs a:hover{text-decoration:underline}
-.langs a[aria-current]{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-thickness:2px;
-text-underline-offset:.35em}
-.hero{padding:3rem 0 0}
-.hello{display:flex;align-items:center;gap:1.75rem;margin:0 0 2rem}
-.cat{flex:none;width:12rem;height:auto;transform:rotate(-4deg);filter:drop-shadow(0 .5rem .7rem var(--shadow))}
-h1{margin:2.4rem 0 0;font-size:3.6rem;line-height:1.05;letter-spacing:-.025em}
-.intro,.prose{max-width:40rem}
-.intro p,.prose p{margin:0 0 1.1rem}
-.intro .lead{font-size:1.25rem;line-height:1.55;color:var(--text)}
-h2{margin:4.25rem 0 1.25rem;font-size:1.85rem;line-height:1.2;letter-spacing:-.015em}
-.project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.25rem 2.75rem;padding:2.25rem 0}
-.project:first-child{padding-top:.5rem}
-.project+.project{border-top:1px solid var(--rule)}
-.project h3{margin:0 0 .6rem;font-size:1.5rem;line-height:1.25;letter-spacing:-.01em}
-.project p{margin:0 0 1rem}
-.project .what{font-size:1.1rem;color:var(--text)}
-.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
-.btn{display:inline-flex;align-items:center;min-height:2.75rem;padding:.45rem 1.1rem;border:2px solid var(--btn);
-border-radius:.5rem;color:var(--text);font-weight:600;text-decoration:none}
-.btn:hover{text-decoration:underline;text-decoration-thickness:2px}
-.btn.primary{background:var(--btn);color:var(--btn-text)}
-.shot{margin:0}
-.shot img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:.5rem}
-.shot.tall img{width:auto;max-width:100%;max-height:26rem}
-.shot figcaption{margin-top:.6rem;font-size:.875rem;line-height:1.5}
-.stack{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.55rem 2.25rem;max-width:46rem;margin:0}
-.stack dt{font-weight:600;color:var(--text)}
-.stack dd{margin:0}
-footer{margin-top:5rem;border-top:1px solid var(--rule);padding:1.75rem 0 3rem;font-size:.9rem}
-footer p{margin:0 0 .4rem}
-@media (max-width:760px){
-html{font-size:106.25%}
-.hero{padding-top:2rem}
-.hello{gap:1.1rem;margin-bottom:1.5rem}
-.cat{width:7.25rem}
-h1{margin-top:1.3rem;font-size:2.3rem}
-.intro .lead{font-size:1.15rem}
-h2{margin-top:3.25rem;font-size:1.55rem}
-.project{grid-template-columns:minmax(0,1fr);padding:1.75rem 0}
-.stack{grid-template-columns:minmax(0,1fr);gap:0}
-.stack dd{margin-bottom:.8rem}
+:root{
+  --bg:#0c0c0e; --bg-2:#0f0f11; --surface:#161618; --surface-2:#1c1c1f;
+  --border:#242428; --border-2:#38383a;
+  --text:#f2f2f3; --text-2:#c7c7cc; --muted:#9a9aa0;
+  --blue:#007aff; --blue-2:#4da3ff; --blue-3:#0056b3;
+  --green:#30d158; --amber:#ff9f0a; --red:#ff453a;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",monospace;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  color-scheme:dark;
 }
-@media (max-width:380px){.cat{width:6.25rem}h1{font-size:2rem}}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--text-2);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+html[lang="zh-Hans"] body{line-height:1.75}
+h1,h2,h3{color:var(--text);margin:0}
+p{margin:0 0 .9rem;text-wrap:pretty}
+a{color:var(--blue-2);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:2px solid var(--blue-2);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-100vw;top:.5rem}
+.skip:focus{left:1rem;z-index:20;background:var(--bg);color:var(--text);padding:.5rem .9rem;border:1px solid var(--border-2);border-radius:6px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.25rem)}
+.ps{color:var(--blue-2)}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:rgba(12,12,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+@supports (background:color-mix(in srgb,#000 50%,transparent)){.top{background:color-mix(in srgb,var(--bg) 88%,transparent)}}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1.25rem;min-height:3.25rem;padding-top:.35rem;padding-bottom:.35rem}
+.brand{font-family:var(--mono);font-weight:500;font-size:.92rem;color:var(--text);text-decoration:none;letter-spacing:.01em}
+.brand:hover{text-decoration:none;color:var(--blue-2)}
+nav.sections{display:flex;flex-wrap:wrap;gap:.1rem 1.05rem;font-family:var(--mono);font-size:.8rem}
+nav.sections a{color:var(--muted);text-decoration:none;padding:.2rem 0}
+nav.sections a:hover{color:var(--text)}
+.tools{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .5rem}
+.gh{font-family:var(--mono);font-size:.78rem;color:var(--text-2);text-decoration:none;border:1px solid var(--border-2);border-radius:6px;padding:.25rem .6rem}
+.gh:hover{color:var(--text);border-color:var(--blue-2);text-decoration:none}
+.langs-menu{position:relative;font-family:var(--mono);font-size:.78rem}
+.langs-menu summary{list-style:none;cursor:pointer;color:var(--text-2);border:1px solid var(--border-2);border-radius:6px;padding:.25rem .55rem;user-select:none}
+.langs-menu summary::-webkit-details-marker{display:none}
+.langs-menu summary::after{content:" ▾";color:var(--muted)}
+.langs-menu[open] summary{border-color:var(--blue-2);color:var(--text)}
+.langs-menu ul{position:absolute;right:0;top:calc(100% + .35rem);min-width:100%;max-width:calc(100vw - 2rem);z-index:20;list-style:none;margin:0;padding:.3rem;background:var(--surface);border:1px solid var(--border-2);border-radius:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);display:grid;gap:.1rem}
+.langs-menu li a{display:block;padding:.25rem .5rem;border-radius:5px;color:var(--text-2);text-decoration:none;white-space:nowrap}
+.langs-menu li a:hover{background:var(--bg-2);color:var(--text)}
+.langs-menu li a[aria-current]{color:var(--blue-2);font-weight:500}
+
+/* hero terminal */
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.4fr);gap:1.75rem;align-items:start;padding-top:clamp(2rem,5vh,3.25rem);padding-bottom:.5rem}
+.win{border:1px solid var(--border-2);border-radius:10px;background:var(--surface);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.win-bar{display:flex;align-items:center;gap:.6rem;padding:.5rem .8rem;border-bottom:1px solid var(--border);background:var(--bg-2)}
+.dots{display:inline-flex;gap:.34rem;flex:none}
+.dots i{width:.52rem;height:.52rem;border-radius:50%;background:var(--border-2)}
+.dots i:nth-child(1){background:#ff5f57}
+.dots i:nth-child(2){background:#febc2e}
+.dots i:nth-child(3){background:#28c840}
+.win-title{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin:0 auto}
+.win-body{padding:clamp(1.1rem,2.4vw,1.9rem)}
+.cmd{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin:0 0 .35rem}
+.who{font-family:var(--mono);font-size:.86rem;color:var(--text-2);margin:0 0 1.25rem}
+.who .dim{color:var(--muted)}
+h1{font-family:var(--mono);font-weight:500;font-size:clamp(1.65rem,4.1vw,2.9rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 .95rem;text-wrap:balance}
+html[lang="zh-Hans"] h1{word-break:keep-all;font-size:clamp(1.45rem,3.4vw,2.5rem)}
+.lead{max-width:38rem;font-size:1rem;line-height:1.62;margin:0 0 1.35rem}
+.cta{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.15rem}
+.btn{font-family:var(--mono);font-size:.8rem;display:inline-flex;align-items:center;min-height:2.4rem;padding:.35rem .9rem;border:1px solid var(--border-2);border-radius:7px;color:var(--text);text-decoration:none;background:var(--bg-2);transition:border-color .15s,color .15s,background .15s}
+.btn:hover{text-decoration:none;border-color:var(--blue-2);color:#fff}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-3);border-color:var(--blue-3);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:.35rem .95rem;list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+.facts b{color:var(--text);font-weight:500}
+.facts li::before{content:"●";color:var(--blue);font-size:.55em;vertical-align:.2em;margin-right:.4rem}
+
+/* ascii cat */
+.cat-wrap{align-self:center;padding-top:0}
+.cat{font-family:var(--mono);font-size:clamp(.82rem,1.35vw,1.2rem);line-height:1.15;color:var(--blue-2);margin:0;white-space:pre;overflow-x:auto}
+.cat-note{font-family:var(--mono);font-size:.68rem;color:var(--muted);margin:.7rem 0 0;white-space:nowrap}
+.cursor::after{content:"▋";color:var(--blue-2);animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cursor::after{animation:none}}
+
+/* sections */
+section{padding:clamp(2.2rem,5.2vh,3.4rem) 0 0}
+.sec-cmd{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin:0 0 .3rem}
+h2{font-family:var(--mono);font-weight:500;font-size:clamp(1.15rem,2.3vw,1.55rem);letter-spacing:-.01em;margin:0 0 1.1rem;text-wrap:balance}
+.about{max-width:52rem}
+.about p{font-size:.98rem}
+.about p:last-child{margin-bottom:0}
+
+/* project cards */
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;align-items:stretch}
+.card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .15s}
+.card:hover{border-color:var(--blue)}
+.card-head{display:flex;align-items:center;gap:.55rem;padding:.42rem .7rem;border-bottom:1px solid var(--border);background:var(--bg-2)}
+.card-head .path{font-family:var(--mono);font-size:.68rem;color:var(--muted);margin-left:.15rem}
+.card-body{display:flex;flex-direction:column;padding:1rem;flex:1}
+.card h3{font-family:var(--mono);font-weight:500;font-size:1rem;letter-spacing:-.01em;margin:0 0 .55rem}
+.card .what{font-family:var(--mono);font-size:.8rem;line-height:1.5;color:var(--text);margin:0 0 .6rem}
+.card p{font-size:.9rem;line-height:1.55;margin:0 0 .65rem}
+.card .proof{font-family:var(--mono);font-size:.74rem;line-height:1.5;color:var(--blue-2);margin:0 0 .75rem}
+.tags{display:flex;flex-wrap:wrap;gap:.32rem;margin:0 0 .8rem}
+.tags span{font-family:var(--mono);font-size:.68rem;color:var(--text-2);border:1px solid var(--border);border-radius:5px;padding:.08rem .42rem;background:var(--bg-2)}
+.card .shot{margin:auto 0 0;border:1px solid var(--border);border-radius:7px;overflow:hidden;background:#0a0a0b}
+.card .shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.card .shot.tall img{aspect-ratio:16/9;object-fit:contain;padding:.4rem}
+.card .shot figcaption{font-family:var(--mono);font-size:.68rem;color:var(--muted);padding:.4rem .55rem;border-top:1px solid var(--border);background:var(--bg-2)}
+.card .links{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:.75rem;font-family:var(--mono);font-size:.74rem}
+.card .links a{color:var(--text-2);text-decoration:none;border-bottom:1px dashed var(--border-2);padding-bottom:1px}
+.card .links a:hover{color:var(--blue-2);border-color:var(--blue-2)}
+
+/* runs */
+.runs{list-style:none;margin:0;padding:0;border:1px solid var(--border);border-radius:10px;background:var(--surface);overflow:hidden}
+.runs li{display:grid;grid-template-columns:auto minmax(7rem,1fr) minmax(6rem,auto) minmax(0,2fr);gap:.2rem 1.1rem;align-items:center;padding:.65rem 1rem;border-top:1px solid var(--border);font-size:.9rem}
+.runs li:first-child{border-top:0}
+.runs .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--green);box-shadow:0 0 7px rgba(48,209,88,.6)}
+.runs b{font-family:var(--mono);font-weight:500;font-size:.85rem;color:var(--text)}
+.runs code{font-family:var(--mono);font-size:.74rem;color:var(--blue-2);white-space:nowrap}
+.runs .role{font-family:var(--mono);font-size:.75rem;color:var(--muted)}
+
+/* how */
+.comments{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;max-width:56rem}
+.comments li{font-family:var(--mono);font-size:.82rem;line-height:1.6;color:var(--text-2)}
+.comments .hash{color:var(--blue-2);margin-right:.5rem}
+
+/* stack */
+.stack-groups{display:grid;gap:.7rem;max-width:56rem}
+.stack-group{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .75rem}
+.stack-label{font-family:var(--mono);font-size:.76rem;color:var(--muted);min-width:9.5rem}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.stack li{font-family:var(--mono);font-size:.76rem;color:var(--text-2);border:1px solid var(--border);border-radius:5px;padding:.18rem .5rem;background:var(--bg-2)}
+.stack li:hover{border-color:var(--border-2);color:var(--text)}
+.contact{max-width:56rem;font-size:.98rem}
+
+/* footer */
+footer{margin-top:clamp(2.5rem,6vh,3.6rem);border-top:1px solid var(--border);font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+footer .wrap{padding-top:1.2rem;padding-bottom:2.4rem}
+footer .cmd{margin-bottom:.3rem}
+.foot-out{color:var(--text-2);margin:0 0 1rem}
+.foot-out a{color:var(--text-2)}
+.statusbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1rem;border-top:1px solid var(--border);padding-top:.6rem;margin-top:1.6rem;font-size:.7rem;color:var(--muted)}
+.st-main{color:var(--green)}
+.notfound{padding-top:clamp(2rem,6vh,4rem);max-width:52rem}
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;gap:1.5rem}
+ .cat-wrap{align-self:start}
+ .cat{font-size:.78rem}
+ .runs li{grid-template-columns:auto 1fr;gap:.1rem .7rem}
+ .runs .role{grid-column:2}
+ .runs code{grid-column:2}
+ .top .wrap{gap:.3rem .75rem}
+ nav.sections{order:3;flex-basis:100%;gap:.1rem .85rem}
+}
+@media (max-width:480px){
+ .facts li::before{display:none}
+ .card-body{padding:.85rem}
+}
 """
 
 LINK = re.compile(r"\[([^\]]+)\]\((\w+)\)")
@@ -798,10 +995,17 @@ def links(lang: str) -> dict:
 
 
 def fonts_css() -> str:
-    return "".join(
-        f'@font-face{{font-family:"IBM Plex Sans";font-style:normal;font-weight:{w};font-display:swap;'
-        f'src:url(fonts/ibm-plex-sans-{sub}-{w}-normal.woff2) format("woff2");unicode-range:{rng}}}\n'
-        for sub, rng in FONT_RANGES.items() for w in (400, 600, 700))
+    out = []
+    for sub, rng in FONT_RANGES.items():
+        for w in (400, 600, 700):
+            out.append(
+                f'@font-face{{font-family:"IBM Plex Sans";font-style:normal;font-weight:{w};font-display:swap;'
+                f'src:url(fonts/ibm-plex-sans-{sub}-{w}-normal.woff2) format("woff2");unicode-range:{rng}}}\n')
+        for w in (400, 500):
+            out.append(
+                f'@font-face{{font-family:"IBM Plex Mono";font-style:normal;font-weight:{w};font-display:swap;'
+                f'src:url(fonts/ibm-plex-mono-{sub}-{w}-normal.woff2) format("woff2");unicode-range:{rng}}}\n')
+    return "".join(out)
 
 
 def stylesheet() -> str:
@@ -830,12 +1034,11 @@ def head(lang: str, title: str, desc: str, up: str, css_ver: str, canonical: str
         parts += [f'<link rel="alternate" hreflang="{LANGS[c][1]}" href="{url(c)}">' for c in LANGS]
         parts.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}">')
     parts += [
-        '<meta name="color-scheme" content="dark light">',
-        '<meta name="theme-color" content="#0f1b2d" media="(prefers-color-scheme: dark)">',
-        '<meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">',
+        '<meta name="color-scheme" content="dark">',
+        '<meta name="theme-color" content="#0c0c0e">',
         f'<link rel="icon" href="{up}favicon.ico" sizes="16x16 32x32 48x48">',
         f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">',
-        f'<link rel="preload" href="{up}assets/fonts/ibm-plex-sans-{font}-400-normal.woff2" as="font" '
+        f'<link rel="preload" href="{up}assets/fonts/ibm-plex-mono-{font}-400-normal.woff2" as="font" '
         'type="font/woff2" crossorigin>',
         f'<link rel="stylesheet" href="{up}assets/site.css?v={css_ver}">',
         f'<script src="{up}assets/lang.js" defer></script>',
@@ -844,7 +1047,8 @@ def head(lang: str, title: str, desc: str, up: str, css_ver: str, canonical: str
 
 
 def page(lang: str, css_ver: str, now: str) -> str:
-    s, L = T[lang], links(lang)
+    s = {**T[lang], **EXTRA[lang]}
+    L = links(lang)
     up = "" if lang == "en" else "../"
     hl = LANGS[lang][1]
 
@@ -903,7 +1107,7 @@ def page(lang: str, css_ver: str, now: str) -> str:
         f'<meta property="og:image" content="{BASE}assets/og/{lang}.png">',
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        f'<meta property="og:image:alt" content="{e(s["h1"] + ". " + s["og_line"] + ".")}">',
+        f'<meta property="og:image:alt" content="{e(s["h1"].rstrip(".。 ") + ". " + s["og_line"] + ".")}">',
         '<meta property="profile:username" content="f1devbin">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<script type="application/ld+json">{ld_json}</script>',
@@ -922,22 +1126,38 @@ def page(lang: str, css_ver: str, now: str) -> str:
         else:
             srcset = ", ".join(f"{up}assets/{pid}-{x}.webp {x}w" for x in (640, 960, 1280))
             img = (f'<img src="{up}assets/{pid}-1280.webp" srcset="{srcset}" '
-                   f'sizes="(max-width: 760px) calc(100vw - 40px), 400px" width="{w}" height="{h}" '
+                   f'sizes="(max-width: 760px) calc(100vw - 40px), 420px" width="{w}" height="{h}" '
                    f'alt="{e(s[pid + "_alt"])}" loading="lazy" decoding="async">')
-        return (f'<article class="project" id="{pid}" aria-labelledby="{pid}-h">\n<div>\n'
+        tags = "".join(f"<span>{e(x)}</span>" for x in PROJECT_TAGS[pid])
+        live = (f'<a href="{e(L[pid + "_live"])}">{e(s[pid + "_cta"])}&nbsp;↗</a>'
+                if L.get(pid + "_live") else "")
+        plinks = f'{live}<a href="{e(L[pid + "_repo"])}">{e(s["source"])}&nbsp;↗</a>'
+        return (f'<article class="card" id="{pid}" aria-labelledby="{pid}-h">\n'
+                f'<div class="card-head" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span>'
+                f'<span class="path">~/projects/{pid}</span></div>\n<div class="card-body">\n'
                 f'<h3 id="{pid}-h">{e(name)}</h3>\n'
                 f'<p class="what">{r(s[pid + "_what"])}</p>\n<p>{r(s[pid + "_story"])}</p>\n'
-                f'<p>{r(s[pid + "_proof"])}</p>\n'
-                f'<p class="actions">{(f'<a class="btn primary" href="{e(L[pid + "_live"])}">{e(s[pid + "_cta"])}</a> ' if L.get(pid + "_live") else "")}'
-                f'<a class="btn" href="{e(L[pid + "_repo"])}">{e(s["source"])}</a></p>\n</div>\n'
+                f'<p class="proof">{r(s[pid + "_proof"])}</p>\n'
+                f'<div class="tags">{tags}</div>\n'
                 f'<figure class="shot{" tall" if pid in TALL else ""}">{img}'
-                f'<figcaption>{e(s[pid + "_cap"])}</figcaption></figure>\n</article>')
+                f'<figcaption>{e(s[pid + "_cap"])}</figcaption></figure>\n'
+                f'<div class="links">{plinks}</div>\n</div>\n</article>')
 
-    lead = ' class="lead"'
-    intro = "\n".join(f'<p{lead if i == 0 else ""}>{r(p)}</p>' for i, p in enumerate(s["intro"]))
-    cat_w, cat_h = SIZES["cat"]
-    how = "\n".join(f"<p>{r(p)}</p>" for p in s["how"])
-    stack = "\n".join(f"<dt>{t(term)}</dt><dd>{e(v)}</dd>" for term, v in zip(s["stack"], STACK))
+    intro_html = "\n".join(f"<p>{r(p)}</p>" for p in s["intro"])
+    how = "\n".join(f'<li><span class="hash" aria-hidden="true">#</span>{r(p)}</li>' for p in s["how"])
+    runs = "\n".join(
+        f'<li><span class="dot" aria-hidden="true"></span><b>{e(name)}</b><code>{e(host)}</code>'
+        f'<span class="role">{e(role)}</span></li>' for name, host, role in s["runs"])
+    stack = "\n".join(
+        f'<div class="stack-group"><span class="stack-label">{t(term)}</span><ul class="stack">'
+        + "".join(f"<li>{e(x)}</li>" for x in vals.split(", ")) + "</ul></div>"
+        for term, vals in zip(s["stack"], STACK))
+    facts = "\n".join([
+        f'<li><b>6</b> {t(s["fact_projects"])}</li>',
+        f'<li><b>7</b> {t(s["fact_langs"])}</li>',
+        f'<li>{t(s["fact_license"])}</li>',
+        f'<li><b>2022</b> {t(s["fact_year"])}</li>',
+    ])
     return f"""<!doctype html>
 <html lang="{hl}">
 <head>
@@ -946,51 +1166,101 @@ def page(lang: str, css_ver: str, now: str) -> str:
 <body>
 <a class="skip" href="#main">{e(s["skip"])}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="./">f1devbin</a>
-<nav aria-label="{e(s["lang_label"])}"><ul class="langs">{langs}</ul></nav>
+<a class="brand" href="./"><span class="ps" aria-hidden="true">$</span> f1devbin</a>
+<nav class="sections" aria-label="{e(s["nav_label"])}">
+<a href="#projects">{e(s["nav_projects"])}</a>
+<a href="#runs">{e(s["nav_runs"])}</a>
+<a href="#how">{e(s["nav_how"])}</a>
+<a href="#stack">{e(s["nav_stack"])}</a>
+<a href="#contact">{e(s["nav_contact"])}</a>
+</nav>
+<div class="tools">
+<nav aria-label="{e(s["lang_label"])}"><details class="langs-menu"><summary>{e(LANGS[lang][0])}</summary><ul class="langs">{langs}</ul></details></nav>
+<a class="gh" href="{GH}">GitHub&nbsp;↗</a>
+</div>
 </div></header>
-<main id="main" class="wrap">
-<section class="hero" aria-labelledby="hi">
-<div class="hello"><img class="cat" src="{up}assets/cat.webp" srcset="{up}assets/cat-240.webp 240w, {up}assets/cat.webp {cat_w}w" sizes="{CAT_SIZES}" width="{cat_w}" height="{cat_h}" alt="{e(s["cat_alt"])}" fetchpriority="high"><h1 id="hi">{e(typo(s["h1"], lang))}</h1></div>
-<div class="intro">
-{intro}
+<main id="main">
+<section class="hero wrap" aria-labelledby="hi">
+<div class="win">
+<div class="win-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="win-title">max@f1devbin: ~</span></div>
+<div class="win-body">
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> whoami</p>
+<p class="who">max <span class="dim">(f1devbin)</span> — {t(s["og_line"])}</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> cat mission.txt</p>
+<h1 id="hi">{e(typo(s["h1"], lang))}</h1>
+<p class="lead">{r(s["lead"])}</p>
+<div class="cta">
+<a class="btn primary" href="#projects">{t(s["cta_projects"])}</a>
+<a class="btn" href="{GH}">GitHub</a>
+</div>
+<ul class="facts">
+{facts}
+</ul>
+</div>
+</div>
+<div class="cat-wrap">
+<pre class="cat" role="img" aria-label="{e(s["cat_art"])}">{CAT_ART}</pre>
+<p class="cat-note" aria-hidden="true">// mascot, ASCII edition <span class="cursor"></span></p>
 </div>
 </section>
-<section aria-labelledby="projects">
-<h2 id="projects">{t(s["projects_h"])}</h2>
+
+<section id="about" class="wrap" aria-labelledby="about-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat about.txt</p>
+<h2 id="about-h">{t(s["about_h"])}</h2>
+<div class="about">
+{intro_html}
+</div>
+</section>
+
+<section id="projects" class="wrap" aria-labelledby="projects-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> ls projects/</p>
+<h2 id="projects-h">{t(s["projects_h"])}</h2>
 <div class="projects">
 {project("crl", "Crypto Research Labs")}
+{project("svm", "SVM Monitor")}
 {project("tbm", "Telegram Bot Manager")}
 {project("myip", "My IP & Geo")}
 {project("c6", "C6 Zigbee Stick")}
 {project("grbl", "GRBL Wi-Fi Bridge")}
-{project("svm", "SVM Monitor")}
 </div>
 </section>
-<section aria-labelledby="how">
-<h2 id="how">{t(s["how_h"])}</h2>
-<div class="prose">
+
+<section id="runs" class="wrap" aria-labelledby="runs-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> ls nodes/</p>
+<h2 id="runs-h">{t(s["runs_h"])}</h2>
+<ul class="runs">
+{runs}
+</ul>
+</section>
+
+<section id="how" class="wrap" aria-labelledby="how-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat how.txt</p>
+<h2 id="how-h">{t(s["how_h"])}</h2>
+<ul class="comments">
 {how}
-</div>
+</ul>
 </section>
-<section aria-labelledby="stack">
-<h2 id="stack">{t(s["stack_h"])}</h2>
-<dl class="stack">
+
+<section id="stack" class="wrap" aria-labelledby="stack-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat stack.txt</p>
+<h2 id="stack-h">{t(s["stack_h"])}</h2>
+<div class="stack-groups">
 {stack}
-</dl>
-</section>
-<section aria-labelledby="contact">
-<h2 id="contact">{t(s["contact_h"])}</h2>
-<div class="prose">
-<p>{r(s["contact"])}</p>
 </div>
+</section>
+
+<section id="contact" class="wrap" aria-labelledby="contact-h">
+<p class="sec-cmd" aria-hidden="true"><span class="ps">$</span> cat contact.txt</p>
+<h2 id="contact-h">{t(s["contact_h"])}</h2>
+<p class="contact">{r(s["contact"])}</p>
 </section>
 </main>
 <footer><div class="wrap">
-<p>{t(s["foot_privacy"])}</p>
-<p><a href="{GH}">github.com/f1devbin</a></p>
-<p><a href="{L["src"]}">{e(s["foot_src"])}</a></p>
-<p>© {YEAR} {e(s["me"])} (f1devbin)</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> cat footer.txt</p>
+<p class="foot-out">{t(s["foot_privacy"])}</p>
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> whoami</p>
+<p class="foot-out">© {YEAR} {e(s["me"])} (f1devbin) · <a href="{GH}">github.com/f1devbin</a> · <a href="{L["src"]}">{e(s["foot_src"])}</a></p>
+<div class="statusbar" aria-hidden="true"><span class="st-main">● main</span><span>f1devbin.github.io</span><span>utf-8 · lf</span></div>
 </div></footer>
 </body>
 </html>
@@ -1007,14 +1277,18 @@ def not_found(css_ver: str) -> str:
 </head>
 <body>
 <main id="main" class="wrap">
-<section class="hero" aria-labelledby="hi">
-<div class="hello"><img class="cat" src="/assets/cat.webp" width="{SIZES["cat"][0]}" height="{SIZES["cat"][1]}" alt=""><h1 id="hi">404</h1></div>
-<div class="intro">
+<div class="notfound">
+<div class="win">
+<div class="win-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="win-title">max@f1devbin: ~</span></div>
+<div class="win-body">
+<p class="cmd" aria-hidden="true"><span class="ps">$</span> cat notfound.txt</p>
+<h1>404</h1>
 <p class="lead">{e(en["nf_text"])}</p>
-<p lang="ru">{e(ru["nf_text"])}</p>
-<p class="actions"><a class="btn primary" href="/">{e(en["home"])}</a> <a class="btn" href="/ru/" lang="ru">{e(ru["home"])}</a></p>
+<p class="lead" lang="ru">{e(ru["nf_text"])}</p>
+<div class="cta"><a class="btn primary" href="/">{e(en["home"])}</a> <a class="btn" href="/ru/" lang="ru">{e(ru["home"])}</a></div>
 </div>
-</section>
+</div>
+</div>
 </main>
 </body>
 </html>
@@ -1031,6 +1305,7 @@ def sitemap(today: str) -> str:
 
 def main() -> None:
     missing = [k for lang in T for k in T["en"] if k not in T[lang]]
+    missing += [k for lang in EXTRA for k in EXTRA["en"] if k not in EXTRA[lang]]
     if missing:
         raise SystemExit(f"untranslated keys: {missing}")
     css = stylesheet()
